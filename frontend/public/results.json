@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:30:47.207875+00:00",
+  "generated_at": "2026-12-01T04:20:55.147091+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 10 game IDs are unique"
+      "message": "All 7 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 10 games have exactly 2 teams"
+      "message": "All 7 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -363,26 +363,26 @@
       {
         "team": "Brooklyn Nets",
         "wins": 5,
-        "losses": 14,
-        "win_pct": 0.2631579
+        "losses": 15,
+        "win_pct": 0.25
       },
       {
         "team": "Toronto Raptors",
-        "wins": 7,
+        "wins": 8,
         "losses": 11,
-        "win_pct": 0.3888889
-      },
-      {
-        "team": "Boston Celtics",
-        "wins": 12,
-        "losses": 7,
-        "win_pct": 0.6315789
+        "win_pct": 0.42105263
       },
       {
         "team": "New York Knicks",
         "wins": 12,
-        "losses": 7,
-        "win_pct": 0.6315789
+        "losses": 8,
+        "win_pct": 0.6
+      },
+      {
+        "team": "Boston Celtics",
+        "wins": 13,
+        "losses": 8,
+        "win_pct": 0.61904764
       },
       {
         "team": "Philadelphia 76ers",
@@ -392,9 +392,9 @@
       },
       {
         "team": "Milwaukee Bucks",
-        "wins": 3,
+        "wins": 4,
         "losses": 18,
-        "win_pct": 0.14285715
+        "win_pct": 0.18181819
       },
       {
         "team": "Indiana Pacers",
@@ -411,134 +411,134 @@
       {
         "team": "Cleveland Cavaliers",
         "wins": 9,
-        "losses": 10,
-        "win_pct": 0.47368422
+        "losses": 11,
+        "win_pct": 0.45
       },
       {
         "team": "Detroit Pistons",
-        "wins": 12,
-        "losses": 6,
-        "win_pct": 0.6666667
+        "wins": 13,
+        "losses": 7,
+        "win_pct": 0.65
       },
       {
         "team": "Charlotte Hornets",
-        "wins": 4,
+        "wins": 5,
         "losses": 14,
-        "win_pct": 0.22222222
+        "win_pct": 0.2631579
       },
       {
         "team": "Washington Wizards",
         "wins": 7,
-        "losses": 13,
-        "win_pct": 0.35
+        "losses": 14,
+        "win_pct": 0.33333334
       },
       {
         "team": "Orlando Magic",
-        "wins": 8,
+        "wins": 9,
         "losses": 10,
-        "win_pct": 0.44444445
+        "win_pct": 0.47368422
       },
       {
         "team": "Miami Heat",
-        "wins": 11,
-        "losses": 7,
-        "win_pct": 0.6111111
-      },
-      {
-        "team": "Atlanta Hawks",
-        "wins": 12,
-        "losses": 6,
-        "win_pct": 0.6666667
-      },
-      {
-        "team": "Utah Jazz",
-        "wins": 3,
-        "losses": 17,
-        "win_pct": 0.15
-      },
-      {
-        "team": "Oklahoma City Thunder",
-        "wins": 10,
-        "losses": 10,
-        "win_pct": 0.5
-      },
-      {
-        "team": "Denver Nuggets",
-        "wins": 11,
-        "losses": 6,
-        "win_pct": 0.64705884
-      },
-      {
-        "team": "Portland Trail Blazers",
-        "wins": 13,
-        "losses": 6,
-        "win_pct": 0.68421054
-      },
-      {
-        "team": "Minnesota Timberwolves",
-        "wins": 14,
-        "losses": 6,
-        "win_pct": 0.7
-      },
-      {
-        "team": "Sacramento Kings",
-        "wins": 2,
-        "losses": 16,
-        "win_pct": 0.11111111
-      },
-      {
-        "team": "LA Clippers",
-        "wins": 4,
-        "losses": 14,
-        "win_pct": 0.22222222
-      },
-      {
-        "team": "Phoenix Suns",
-        "wins": 9,
-        "losses": 9,
-        "win_pct": 0.5
-      },
-      {
-        "team": "Golden State Warriors",
-        "wins": 10,
-        "losses": 9,
-        "win_pct": 0.5263158
-      },
-      {
-        "team": "Los Angeles Lakers",
-        "wins": 15,
-        "losses": 4,
-        "win_pct": 0.7894737
-      },
-      {
-        "team": "New Orleans Pelicans",
-        "wins": 6,
-        "losses": 14,
-        "win_pct": 0.3
-      },
-      {
-        "team": "Dallas Mavericks",
         "wins": 12,
         "losses": 7,
         "win_pct": 0.6315789
       },
       {
-        "team": "Houston Rockets",
+        "team": "Atlanta Hawks",
+        "wins": 13,
+        "losses": 6,
+        "win_pct": 0.68421054
+      },
+      {
+        "team": "Utah Jazz",
+        "wins": 4,
+        "losses": 17,
+        "win_pct": 0.1904762
+      },
+      {
+        "team": "Oklahoma City Thunder",
+        "wins": 11,
+        "losses": 10,
+        "win_pct": 0.52380955
+      },
+      {
+        "team": "Denver Nuggets",
+        "wins": 11,
+        "losses": 8,
+        "win_pct": 0.57894737
+      },
+      {
+        "team": "Portland Trail Blazers",
+        "wins": 14,
+        "losses": 6,
+        "win_pct": 0.7
+      },
+      {
+        "team": "Minnesota Timberwolves",
         "wins": 15,
+        "losses": 6,
+        "win_pct": 0.71428573
+      },
+      {
+        "team": "Sacramento Kings",
+        "wins": 2,
+        "losses": 17,
+        "win_pct": 0.10526316
+      },
+      {
+        "team": "LA Clippers",
+        "wins": 4,
+        "losses": 15,
+        "win_pct": 0.21052632
+      },
+      {
+        "team": "Phoenix Suns",
+        "wins": 9,
+        "losses": 10,
+        "win_pct": 0.47368422
+      },
+      {
+        "team": "Golden State Warriors",
+        "wins": 11,
+        "losses": 9,
+        "win_pct": 0.55
+      },
+      {
+        "team": "Los Angeles Lakers",
+        "wins": 16,
         "losses": 5,
-        "win_pct": 0.75
+        "win_pct": 0.7619048
+      },
+      {
+        "team": "New Orleans Pelicans",
+        "wins": 6,
+        "losses": 15,
+        "win_pct": 0.2857143
+      },
+      {
+        "team": "Dallas Mavericks",
+        "wins": 12,
+        "losses": 8,
+        "win_pct": 0.6
       },
       {
         "team": "Memphis Grizzlies",
         "wins": 15,
+        "losses": 6,
+        "win_pct": 0.71428573
+      },
+      {
+        "team": "Houston Rockets",
+        "wins": 16,
         "losses": 5,
-        "win_pct": 0.75
+        "win_pct": 0.7619048
       },
       {
         "team": "San Antonio Spurs",
-        "wins": 16,
-        "losses": 4,
-        "win_pct": 0.8
+        "wins": 17,
+        "losses": 5,
+        "win_pct": 0.77272725
       }
     ],
     "rosters": [
@@ -2188,6 +2188,12 @@
       },
       {
         "team": "New York Knicks",
+        "number": "51",
+        "player": "Mohamed Diawara",
+        "player_id": "5289900"
+      },
+      {
+        "team": "New York Knicks",
         "number": "0",
         "player": "Andre Drummond",
         "player_id": "6585"
@@ -3196,12 +3202,6 @@
       },
       {
         "team": "Utah Jazz",
-        "number": "13",
-        "player": "Tony Bradley",
-        "player_id": "4065673"
-      },
-      {
-        "team": "Utah Jazz",
         "number": "0",
         "player": "Kobe Bufkin",
         "player_id": "4683736"
@@ -3283,6 +3283,12 @@
         "number": "28",
         "player": "Brice Sensabaugh",
         "player_id": "5105839"
+      },
+      {
+        "team": "Utah Jazz",
+        "number": "24",
+        "player": "Cam Thomas",
+        "player_id": "4432174"
       },
       {
         "team": "Memphis Grizzlies",
@@ -3725,54 +3731,39 @@
     ],
     "games": [
       {
-        "game_id": "401910054",
-        "matchup": "CLE vs MIA",
-        "score": "44 - 50"
+        "game_id": "401910061",
+        "matchup": "CHA vs WSH",
+        "score": "115 - 103"
       },
       {
-        "game_id": "401910051",
-        "matchup": "MEM vs LAL",
-        "score": "13 - 26"
+        "game_id": "401910062",
+        "matchup": "DET vs DEN",
+        "score": "112 - 99"
       },
       {
-        "game_id": "401910052",
-        "matchup": "SA vs BOS",
-        "score": "16 - 19"
+        "game_id": "401910063",
+        "matchup": "BKN vs OKC",
+        "score": "101 - 109"
       },
       {
-        "game_id": "401910053",
-        "matchup": "UTAH vs PHX",
-        "score": "0 - 0"
+        "game_id": "401910064",
+        "matchup": "HOU vs LAL",
+        "score": "110 - 105"
       },
       {
-        "game_id": "401910055",
-        "matchup": "DET vs ORL",
-        "score": "0 - 0"
+        "game_id": "401910065",
+        "matchup": "DAL vs BOS",
+        "score": "101 - 125"
       },
       {
-        "game_id": "401910056",
-        "matchup": "NY vs ATL",
-        "score": "0 - 0"
+        "game_id": "401910066",
+        "matchup": "MIL vs SA",
+        "score": "132 - 125"
       },
       {
-        "game_id": "401910057",
-        "matchup": "TOR vs DEN",
-        "score": "0 - 0"
-      },
-      {
-        "game_id": "401910058",
-        "matchup": "POR vs NO",
-        "score": "0 - 0"
-      },
-      {
-        "game_id": "401910059",
-        "matchup": "GS vs LAC",
-        "score": "0 - 0"
-      },
-      {
-        "game_id": "401910060",
-        "matchup": "SAC vs MIN",
-        "score": "0 - 0"
+        "game_id": "401910067",
+        "matchup": "SAC vs NO",
+        "score": "43 - 52"
       }
     ]
   }
