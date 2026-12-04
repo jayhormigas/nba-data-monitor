@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:10:39.646557+00:00",
+  "generated_at": "2026-12-04T21:45:04.990215+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 3 game IDs are unique"
+      "message": "All 2 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 3 games have exactly 2 teams"
+      "message": "All 2 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -405,14 +405,14 @@
       {
         "team": "Chicago Bulls",
         "wins": 8,
-        "losses": 12,
-        "win_pct": 0.4
+        "losses": 13,
+        "win_pct": 0.3809524
       },
       {
         "team": "Cleveland Cavaliers",
-        "wins": 9,
+        "wins": 10,
         "losses": 12,
-        "win_pct": 0.42857143
+        "win_pct": 0.45454547
       },
       {
         "team": "Detroit Pistons",
@@ -429,8 +429,8 @@
       {
         "team": "Washington Wizards",
         "wins": 7,
-        "losses": 14,
-        "win_pct": 0.33333334
+        "losses": 15,
+        "win_pct": 0.3181818
       },
       {
         "team": "Orlando Magic",
@@ -446,15 +446,15 @@
       },
       {
         "team": "Miami Heat",
-        "wins": 13,
+        "wins": 14,
         "losses": 7,
-        "win_pct": 0.65
+        "win_pct": 0.6666667
       },
       {
         "team": "Utah Jazz",
         "wins": 5,
-        "losses": 17,
-        "win_pct": 0.22727273
+        "losses": 18,
+        "win_pct": 0.2173913
       },
       {
         "team": "Oklahoma City Thunder",
@@ -470,9 +470,9 @@
       },
       {
         "team": "Portland Trail Blazers",
-        "wins": 14,
+        "wins": 15,
         "losses": 7,
-        "win_pct": 0.6666667
+        "win_pct": 0.6818182
       },
       {
         "team": "Minnesota Timberwolves",
@@ -3731,18 +3731,13 @@
     ],
     "games": [
       {
-        "game_id": "401910086",
-        "matchup": "MIA vs WSH",
+        "game_id": "401909450",
+        "matchup": "ATL vs PHI",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910087",
-        "matchup": "CHI vs CLE",
-        "score": "0 - 0"
-      },
-      {
-        "game_id": "401910089",
-        "matchup": "POR vs UTAH",
+        "game_id": "401909451",
+        "matchup": "DAL vs SA",
         "score": "0 - 0"
       }
     ]
