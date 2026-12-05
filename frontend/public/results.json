@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:45:04.990215+00:00",
+  "generated_at": "2026-12-05T21:39:24.797880+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -387,8 +387,8 @@
       {
         "team": "Philadelphia 76ers",
         "wins": 18,
-        "losses": 5,
-        "win_pct": 0.7826087
+        "losses": 6,
+        "win_pct": 0.75
       },
       {
         "team": "Milwaukee Bucks",
@@ -440,9 +440,9 @@
       },
       {
         "team": "Atlanta Hawks",
-        "wins": 13,
+        "wins": 14,
         "losses": 8,
-        "win_pct": 0.61904764
+        "win_pct": 0.6363636
       },
       {
         "team": "Miami Heat",
@@ -519,8 +519,8 @@
       {
         "team": "Dallas Mavericks",
         "wins": 12,
-        "losses": 9,
-        "win_pct": 0.5714286
+        "losses": 10,
+        "win_pct": 0.54545456
       },
       {
         "team": "Memphis Grizzlies",
@@ -536,9 +536,9 @@
       },
       {
         "team": "San Antonio Spurs",
-        "wins": 18,
+        "wins": 19,
         "losses": 5,
-        "win_pct": 0.7826087
+        "win_pct": 0.7916667
       }
     ],
     "rosters": [
@@ -3731,13 +3731,13 @@
     ],
     "games": [
       {
-        "game_id": "401909450",
-        "matchup": "ATL vs PHI",
+        "game_id": "401909452",
+        "matchup": "DET vs BOS",
         "score": "0 - 0"
       },
       {
-        "game_id": "401909451",
-        "matchup": "DAL vs SA",
+        "game_id": "401909453",
+        "matchup": "POR vs MEM",
         "score": "0 - 0"
       }
     ]

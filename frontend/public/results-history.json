@@ -1,11 +1,5 @@
 [
   {
-    "generated_at": "2026-11-04T20:37:03.436058+00:00",
-    "pass_rate": 100.0,
-    "passed": 18,
-    "failed": 0
-  },
-  {
     "generated_at": "2026-11-05T20:53:25.367410+00:00",
     "pass_rate": 100.0,
     "passed": 18,
@@ -175,6 +169,12 @@
   },
   {
     "generated_at": "2026-12-04T21:45:04.990215+00:00",
+    "pass_rate": 100.0,
+    "passed": 18,
+    "failed": 0
+  },
+  {
+    "generated_at": "2026-12-05T21:39:24.797880+00:00",
     "pass_rate": 100.0,
     "passed": 18,
     "failed": 0
