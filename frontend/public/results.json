@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:39:24.797880+00:00",
+  "generated_at": "2026-12-06T21:34:32.708134+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 2 game IDs are unique"
+      "message": "All 7 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 2 games have exactly 2 teams"
+      "message": "All 7 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -380,9 +380,9 @@
       },
       {
         "team": "Boston Celtics",
-        "wins": 14,
+        "wins": 15,
         "losses": 8,
-        "win_pct": 0.6363636
+        "win_pct": 0.65217394
       },
       {
         "team": "Philadelphia 76ers",
@@ -417,8 +417,8 @@
       {
         "team": "Detroit Pistons",
         "wins": 14,
-        "losses": 7,
-        "win_pct": 0.6666667
+        "losses": 8,
+        "win_pct": 0.6363636
       },
       {
         "team": "Charlotte Hornets",
@@ -471,8 +471,8 @@
       {
         "team": "Portland Trail Blazers",
         "wins": 15,
-        "losses": 7,
-        "win_pct": 0.6818182
+        "losses": 8,
+        "win_pct": 0.65217394
       },
       {
         "team": "Minnesota Timberwolves",
@@ -524,9 +524,9 @@
       },
       {
         "team": "Memphis Grizzlies",
-        "wins": 15,
+        "wins": 16,
         "losses": 8,
-        "win_pct": 0.65217394
+        "win_pct": 0.6666667
       },
       {
         "team": "Houston Rockets",
@@ -3731,13 +3731,38 @@
     ],
     "games": [
       {
-        "game_id": "401909452",
-        "matchup": "DET vs BOS",
+        "game_id": "401937096",
+        "matchup": "HOU vs PHX",
+        "score": "60 - 42"
+      },
+      {
+        "game_id": "401937097",
+        "matchup": "UTAH vs MIL",
         "score": "0 - 0"
       },
       {
-        "game_id": "401909453",
-        "matchup": "POR vs MEM",
+        "game_id": "401937098",
+        "matchup": "CLE vs ORL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937099",
+        "matchup": "NY vs WSH",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937100",
+        "matchup": "MIN vs LAC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937101",
+        "matchup": "OKC vs LAL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937102",
+        "matchup": "DEN vs SAC",
         "score": "0 - 0"
       }
     ]
