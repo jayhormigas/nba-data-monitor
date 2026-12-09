@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:16:30.326931+00:00",
+  "generated_at": "2026-12-09T00:26:59.447511+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 4 game IDs are unique"
+      "message": "All 2 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 4 games have exactly 2 teams"
+      "message": "All 2 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -362,9 +362,9 @@
     "standings": [
       {
         "team": "Brooklyn Nets",
-        "wins": 6,
+        "wins": 7,
         "losses": 15,
-        "win_pct": 0.2857143
+        "win_pct": 0.3181818
       },
       {
         "team": "Toronto Raptors",
@@ -397,16 +397,16 @@
         "win_pct": 0.20833333
       },
       {
+        "team": "Chicago Bulls",
+        "wins": 8,
+        "losses": 14,
+        "win_pct": 0.36363637
+      },
+      {
         "team": "Indiana Pacers",
         "wins": 9,
         "losses": 14,
         "win_pct": 0.39130434
-      },
-      {
-        "team": "Chicago Bulls",
-        "wins": 8,
-        "losses": 13,
-        "win_pct": 0.3809524
       },
       {
         "team": "Cleveland Cavaliers",
@@ -500,9 +500,9 @@
       },
       {
         "team": "Golden State Warriors",
-        "wins": 11,
+        "wins": 12,
         "losses": 10,
-        "win_pct": 0.52380955
+        "win_pct": 0.54545456
       },
       {
         "team": "Los Angeles Lakers",
@@ -513,8 +513,8 @@
       {
         "team": "New Orleans Pelicans",
         "wins": 7,
-        "losses": 16,
-        "win_pct": 0.3043478
+        "losses": 17,
+        "win_pct": 0.29166666
       },
       {
         "team": "Dallas Mavericks",
@@ -3490,6 +3490,12 @@
       },
       {
         "team": "Washington Wizards",
+        "number": "14",
+        "player": "John Ukomadu",
+        "player_id": "5106708"
+      },
+      {
+        "team": "Washington Wizards",
         "number": "00",
         "player": "Tristan Vukcevic",
         "player_id": "4997537"
@@ -3725,24 +3731,14 @@
     ],
     "games": [
       {
-        "game_id": "401937103",
-        "matchup": "IND vs MIA",
-        "score": "138 - 110"
+        "game_id": "401937079",
+        "matchup": "ATL vs BOS",
+        "score": "13 - 19"
       },
       {
-        "game_id": "401937104",
-        "matchup": "TOR vs CHA",
-        "score": "117 - 111"
-      },
-      {
-        "game_id": "401937105",
-        "matchup": "CHI vs BKN",
-        "score": "91 - 118"
-      },
-      {
-        "game_id": "401937106",
-        "matchup": "NO vs GS",
-        "score": "97 - 96"
+        "game_id": "401937080",
+        "matchup": "MEM vs SA",
+        "score": "0 - 0"
       }
     ]
   }
