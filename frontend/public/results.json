@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:26:59.447511+00:00",
+  "generated_at": "2026-12-10T04:49:14.222698+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 2 game IDs are unique"
+      "message": "All 13 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 2 games have exactly 2 teams"
+      "message": "All 13 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -380,9 +380,9 @@
       },
       {
         "team": "Boston Celtics",
-        "wins": 15,
+        "wins": 16,
         "losses": 8,
-        "win_pct": 0.65217394
+        "win_pct": 0.6666667
       },
       {
         "team": "Philadelphia 76ers",
@@ -439,13 +439,13 @@
         "win_pct": 0.52380955
       },
       {
-        "team": "Miami Heat",
+        "team": "Atlanta Hawks",
         "wins": 14,
-        "losses": 8,
-        "win_pct": 0.6363636
+        "losses": 9,
+        "win_pct": 0.6086956
       },
       {
-        "team": "Atlanta Hawks",
+        "team": "Miami Heat",
         "wins": 14,
         "losses": 8,
         "win_pct": 0.6363636
@@ -525,8 +525,8 @@
       {
         "team": "Memphis Grizzlies",
         "wins": 16,
-        "losses": 8,
-        "win_pct": 0.6666667
+        "losses": 9,
+        "win_pct": 0.64
       },
       {
         "team": "Houston Rockets",
@@ -536,9 +536,9 @@
       },
       {
         "team": "San Antonio Spurs",
-        "wins": 19,
+        "wins": 20,
         "losses": 5,
-        "win_pct": 0.7916667
+        "win_pct": 0.8
       }
     ],
     "rosters": [
@@ -793,12 +793,6 @@
         "number": "5",
         "player": "Sam Merrill",
         "player_id": "4066757"
-      },
-      {
-        "team": "Cleveland Cavaliers",
-        "number": "12",
-        "player": "Riley Minix",
-        "player_id": "5177362"
       },
       {
         "team": "Cleveland Cavaliers",
@@ -3406,12 +3400,6 @@
       },
       {
         "team": "Washington Wizards",
-        "number": "26",
-        "player": "Reece Beekman",
-        "player_id": "4432187"
-      },
-      {
-        "team": "Washington Wizards",
         "number": "7",
         "player": "Bub Carrington",
         "player_id": "4845374"
@@ -3731,13 +3719,68 @@
     ],
     "games": [
       {
-        "game_id": "401937079",
-        "matchup": "ATL vs BOS",
-        "score": "13 - 19"
+        "game_id": "401937107",
+        "matchup": "CHA vs NY",
+        "score": "0 - 0"
       },
       {
-        "game_id": "401937080",
-        "matchup": "MEM vs SA",
+        "game_id": "401937108",
+        "matchup": "ORL vs CHI",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937109",
+        "matchup": "WSH vs IND",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401938680",
+        "matchup": "PHI vs DET",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937110",
+        "matchup": "BKN vs NO",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937111",
+        "matchup": "MIA vs CLE",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937112",
+        "matchup": "MIL vs TOR",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401938765",
+        "matchup": "DAL vs POR",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937113",
+        "matchup": "PHX vs OKC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937114",
+        "matchup": "GS vs DEN",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937115",
+        "matchup": "LAL vs UTAH",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937116",
+        "matchup": "SAC vs MIN",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401937117",
+        "matchup": "LAC vs HOU",
         "score": "0 - 0"
       }
     ]
