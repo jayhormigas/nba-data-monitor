@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:04:02.463979+00:00",
+  "generated_at": "2026-12-16T06:51:32.108236+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 11 game IDs are unique"
+      "message": "All 2 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 11 games have exactly 2 teams"
+      "message": "All 2 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -399,8 +399,8 @@
       {
         "team": "Cleveland Cavaliers",
         "wins": 10,
-        "losses": 15,
-        "win_pct": 0.4
+        "losses": 16,
+        "win_pct": 0.3846154
       },
       {
         "team": "Chicago Bulls",
@@ -536,9 +536,9 @@
       },
       {
         "team": "San Antonio Spurs",
-        "wins": 21,
+        "wins": 22,
         "losses": 5,
-        "win_pct": 0.8076923
+        "win_pct": 0.8148148
       }
     ],
     "rosters": [
@@ -2626,7 +2626,7 @@
       },
       {
         "team": "Phoenix Suns",
-        "number": "",
+        "number": "5",
         "player": "Dejounte Murray",
         "player_id": "3907497"
       },
@@ -3725,59 +3725,14 @@
     ],
     "games": [
       {
-        "game_id": "401910104",
-        "matchup": "CHA vs TOR",
-        "score": "110 - 99"
+        "game_id": "401910115",
+        "matchup": "CLE vs SA",
+        "score": "113 - 117"
       },
       {
-        "game_id": "401910105",
-        "matchup": "DET vs BKN",
-        "score": "106 - 108"
-      },
-      {
-        "game_id": "401910106",
-        "matchup": "ORL vs PHI",
-        "score": "133 - 101"
-      },
-      {
-        "game_id": "401910107",
-        "matchup": "BOS vs WSH",
-        "score": "134 - 103"
-      },
-      {
-        "game_id": "401910108",
-        "matchup": "CHI vs MIA",
-        "score": "120 - 125"
-      },
-      {
-        "game_id": "401910109",
-        "matchup": "DAL vs MIL",
-        "score": "119 - 104"
-      },
-      {
-        "game_id": "401910110",
-        "matchup": "MEM vs GS",
-        "score": "135 - 129"
-      },
-      {
-        "game_id": "401910111",
-        "matchup": "HOU vs NY",
-        "score": "107 - 113"
-      },
-      {
-        "game_id": "401910112",
-        "matchup": "PHX vs ATL",
-        "score": "124 - 106"
-      },
-      {
-        "game_id": "401910113",
-        "matchup": "UTAH vs MIN",
-        "score": "115 - 119"
-      },
-      {
-        "game_id": "401910114",
-        "matchup": "LAL vs NO",
-        "score": "111 - 103"
+        "game_id": "401910116",
+        "matchup": "POR vs DEN",
+        "score": "105 - 118"
       }
     ]
   }
