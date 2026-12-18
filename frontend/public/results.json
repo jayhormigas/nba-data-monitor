@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:46:11.022893+00:00",
+  "generated_at": "2026-12-18T18:31:32.928422+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 3 game IDs are unique"
+      "message": "All 12 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 3 games have exactly 2 teams"
+      "message": "All 12 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -380,9 +380,9 @@
       },
       {
         "team": "Philadelphia 76ers",
-        "wins": 18,
+        "wins": 19,
         "losses": 9,
-        "win_pct": 0.6666667
+        "win_pct": 0.6785714
       },
       {
         "team": "Boston Celtics",
@@ -403,13 +403,13 @@
         "win_pct": 0.4074074
       },
       {
-        "team": "Chicago Bulls",
+        "team": "Indiana Pacers",
         "wins": 11,
-        "losses": 15,
-        "win_pct": 0.42307693
+        "losses": 16,
+        "win_pct": 0.4074074
       },
       {
-        "team": "Indiana Pacers",
+        "team": "Chicago Bulls",
         "wins": 11,
         "losses": 15,
         "win_pct": 0.42307693
@@ -440,9 +440,9 @@
       },
       {
         "team": "Atlanta Hawks",
-        "wins": 15,
+        "wins": 16,
         "losses": 10,
-        "win_pct": 0.6
+        "win_pct": 0.61538464
       },
       {
         "team": "Miami Heat",
@@ -465,14 +465,14 @@
       {
         "team": "Denver Nuggets",
         "wins": 14,
-        "losses": 10,
-        "win_pct": 0.5833333
+        "losses": 11,
+        "win_pct": 0.56
       },
       {
         "team": "Portland Trail Blazers",
-        "wins": 15,
+        "wins": 16,
         "losses": 11,
-        "win_pct": 0.5769231
+        "win_pct": 0.5925926
       },
       {
         "team": "Minnesota Timberwolves",
@@ -519,8 +519,8 @@
       {
         "team": "Dallas Mavericks",
         "wins": 15,
-        "losses": 10,
-        "win_pct": 0.6
+        "losses": 11,
+        "win_pct": 0.5769231
       },
       {
         "team": "Memphis Grizzlies",
@@ -1528,7 +1528,7 @@
       },
       {
         "team": "Los Angeles Clippers",
-        "number": "32",
+        "number": "",
         "player": "Aaron Gordon",
         "player_id": "3064290"
       },
@@ -1576,7 +1576,7 @@
       },
       {
         "team": "Los Angeles Clippers",
-        "number": "22",
+        "number": "",
         "player": "Zeke Nnaji",
         "player_id": "4431690"
       },
@@ -2626,7 +2626,7 @@
       },
       {
         "team": "Phoenix Suns",
-        "number": "5",
+        "number": "",
         "player": "Dejounte Murray",
         "player_id": "3907497"
       },
@@ -3725,18 +3725,63 @@
     ],
     "games": [
       {
-        "game_id": "401910130",
-        "matchup": "IND vs POR",
+        "game_id": "401910133",
+        "matchup": "CHA vs OKC",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910131",
-        "matchup": "PHI vs DAL",
+        "game_id": "401910135",
+        "matchup": "WSH vs NY",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910132",
-        "matchup": "DEN vs ATL",
+        "game_id": "401910139",
+        "matchup": "TOR vs GS",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910136",
+        "matchup": "BOS vs UTAH",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910137",
+        "matchup": "BKN vs ORL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910138",
+        "matchup": "DET vs CLE",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910134",
+        "matchup": "MIA vs LAC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910140",
+        "matchup": "MEM vs HOU",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910141",
+        "matchup": "MIL vs PHX",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910142",
+        "matchup": "MIN vs LAL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910143",
+        "matchup": "NO vs SAC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910144",
+        "matchup": "SA vs CHI",
         "score": "0 - 0"
       }
     ]
