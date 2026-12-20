@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:59:15.484036+00:00",
+  "generated_at": "2026-12-20T18:04:24.991433+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 4 game IDs are unique"
+      "message": "All 10 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 4 games have exactly 2 teams"
+      "message": "All 10 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -411,8 +411,8 @@
       {
         "team": "Chicago Bulls",
         "wins": 12,
-        "losses": 15,
-        "win_pct": 0.44444445
+        "losses": 16,
+        "win_pct": 0.42857143
       },
       {
         "team": "Detroit Pistons",
@@ -421,28 +421,28 @@
         "win_pct": 0.5925926
       },
       {
+        "team": "Charlotte Hornets",
+        "wins": 9,
+        "losses": 18,
+        "win_pct": 0.33333334
+      },
+      {
         "team": "Washington Wizards",
         "wins": 10,
         "losses": 18,
         "win_pct": 0.35714287
       },
       {
-        "team": "Charlotte Hornets",
-        "wins": 9,
-        "losses": 17,
-        "win_pct": 0.34615386
-      },
-      {
         "team": "Orlando Magic",
         "wins": 14,
-        "losses": 12,
-        "win_pct": 0.53846157
+        "losses": 13,
+        "win_pct": 0.5185185
       },
       {
         "team": "Atlanta Hawks",
-        "wins": 16,
+        "wins": 17,
         "losses": 10,
-        "win_pct": 0.61538464
+        "win_pct": 0.6296296
       },
       {
         "team": "Miami Heat",
@@ -465,14 +465,14 @@
       {
         "team": "Denver Nuggets",
         "wins": 14,
-        "losses": 11,
-        "win_pct": 0.56
+        "losses": 12,
+        "win_pct": 0.53846157
       },
       {
         "team": "Portland Trail Blazers",
-        "wins": 16,
+        "wins": 17,
         "losses": 11,
-        "win_pct": 0.5925926
+        "win_pct": 0.60714287
       },
       {
         "team": "Minnesota Timberwolves",
@@ -506,9 +506,9 @@
       },
       {
         "team": "Los Angeles Lakers",
-        "wins": 21,
+        "wins": 22,
         "losses": 6,
-        "win_pct": 0.7777778
+        "win_pct": 0.78571427
       },
       {
         "team": "New Orleans Pelicans",
@@ -518,9 +518,9 @@
       },
       {
         "team": "Dallas Mavericks",
-        "wins": 15,
+        "wins": 16,
         "losses": 11,
-        "win_pct": 0.5769231
+        "win_pct": 0.5925926
       },
       {
         "team": "Memphis Grizzlies",
@@ -550,7 +550,7 @@
       },
       {
         "team": "Atlanta Hawks",
-        "number": "",
+        "number": "30",
         "player": "Rafael Castro",
         "player_id": "4684443"
       },
@@ -1042,12 +1042,6 @@
       },
       {
         "team": "Chicago Bulls",
-        "number": "00",
-        "player": "Orlando Robinson",
-        "player_id": "4593049"
-      },
-      {
-        "team": "Chicago Bulls",
         "number": "22",
         "player": "Jaylin Sellers",
         "player_id": "4898010"
@@ -1216,13 +1210,13 @@
       },
       {
         "team": "Denver Nuggets",
-        "number": "",
+        "number": "22",
         "player": "Kris Dunn",
         "player_id": "2991139"
       },
       {
         "team": "Denver Nuggets",
-        "number": "",
+        "number": "8",
         "player": "Rui Hachimura",
         "player_id": "4066648"
       },
@@ -1264,7 +1258,7 @@
       },
       {
         "team": "Denver Nuggets",
-        "number": "",
+        "number": "24",
         "player": "Derrick Jones Jr.",
         "player_id": "3936099"
       },
@@ -1528,7 +1522,7 @@
       },
       {
         "team": "Los Angeles Clippers",
-        "number": "",
+        "number": "32",
         "player": "Aaron Gordon",
         "player_id": "3064290"
       },
@@ -1576,7 +1570,7 @@
       },
       {
         "team": "Los Angeles Clippers",
-        "number": "",
+        "number": "22",
         "player": "Zeke Nnaji",
         "player_id": "4431690"
       },
@@ -1618,7 +1612,7 @@
       },
       {
         "team": "Los Angeles Lakers",
-        "number": "",
+        "number": "20",
         "player": "Carson Cooper",
         "player_id": "5105817"
       },
@@ -2626,7 +2620,7 @@
       },
       {
         "team": "Phoenix Suns",
-        "number": "",
+        "number": "5",
         "player": "Dejounte Murray",
         "player_id": "3907497"
       },
@@ -3725,23 +3719,53 @@
     ],
     "games": [
       {
-        "game_id": "401910145",
-        "matchup": "CHA vs POR",
+        "game_id": "401910149",
+        "matchup": "BKN vs WSH",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910146",
-        "matchup": "ATL vs ORL",
+        "game_id": "401910150",
+        "matchup": "TOR vs HOU",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910147",
-        "matchup": "DAL vs CHI",
+        "game_id": "401910151",
+        "matchup": "MEM vs PHX",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910148",
-        "matchup": "DEN vs LAL",
+        "game_id": "401910152",
+        "matchup": "CLE vs UTAH",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910153",
+        "matchup": "MIA vs SAC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910154",
+        "matchup": "ATL vs OKC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910155",
+        "matchup": "NO vs SA",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910156",
+        "matchup": "BOS vs DET",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910157",
+        "matchup": "MIL vs GS",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910158",
+        "matchup": "LAC vs IND",
         "score": "0 - 0"
       }
     ]
