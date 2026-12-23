@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:06:07.851100+00:00",
+  "generated_at": "2026-12-23T19:44:48.837958+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 3 game IDs are unique"
+      "message": "All 15 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 3 games have exactly 2 teams"
+      "message": "All 15 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -369,8 +369,8 @@
       {
         "team": "Toronto Raptors",
         "wins": 12,
-        "losses": 16,
-        "win_pct": 0.42857143
+        "losses": 17,
+        "win_pct": 0.41379312
       },
       {
         "team": "New York Knicks",
@@ -416,15 +416,15 @@
       },
       {
         "team": "Detroit Pistons",
-        "wins": 16,
+        "wins": 17,
         "losses": 12,
-        "win_pct": 0.5714286
+        "win_pct": 0.5862069
       },
       {
         "team": "Washington Wizards",
-        "wins": 10,
+        "wins": 11,
         "losses": 19,
-        "win_pct": 0.3448276
+        "win_pct": 0.36666667
       },
       {
         "team": "Charlotte Hornets",
@@ -459,8 +459,8 @@
       {
         "team": "Oklahoma City Thunder",
         "wins": 15,
-        "losses": 13,
-        "win_pct": 0.53571427
+        "losses": 14,
+        "win_pct": 0.51724136
       },
       {
         "team": "Denver Nuggets",
@@ -493,16 +493,16 @@
         "win_pct": 0.17857143
       },
       {
-        "team": "Phoenix Suns",
+        "team": "Golden State Warriors",
         "wins": 15,
         "losses": 14,
         "win_pct": 0.51724136
       },
       {
-        "team": "Golden State Warriors",
+        "team": "Phoenix Suns",
         "wins": 15,
-        "losses": 13,
-        "win_pct": 0.53571427
+        "losses": 14,
+        "win_pct": 0.51724136
       },
       {
         "team": "Los Angeles Lakers",
@@ -518,9 +518,9 @@
       },
       {
         "team": "Dallas Mavericks",
-        "wins": 16,
+        "wins": 17,
         "losses": 11,
-        "win_pct": 0.5925926
+        "win_pct": 0.60714287
       },
       {
         "team": "Memphis Grizzlies",
@@ -3725,18 +3725,78 @@
     ],
     "games": [
       {
-        "game_id": "401910169",
-        "matchup": "WSH vs TOR",
+        "game_id": "401910172",
+        "matchup": "ATL vs DET",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910170",
-        "matchup": "OKC vs DET",
+        "game_id": "401910173",
+        "matchup": "ORL vs CHA",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910171",
-        "matchup": "GS vs DAL",
+        "game_id": "401910174",
+        "matchup": "WSH vs CLE",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910175",
+        "matchup": "BOS vs POR",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910176",
+        "matchup": "BKN vs SA",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910177",
+        "matchup": "MIA vs CHI",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910178",
+        "matchup": "NY vs UTAH",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910179",
+        "matchup": "PHI vs HOU",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910180",
+        "matchup": "MEM vs TOR",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910181",
+        "matchup": "MIL vs MIN",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910182",
+        "matchup": "NO vs OKC",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910183",
+        "matchup": "PHX vs IND",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910184",
+        "matchup": "LAL vs DEN",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910185",
+        "matchup": "SAC vs DAL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910186",
+        "matchup": "LAC vs GS",
         "score": "0 - 0"
       }
     ]
