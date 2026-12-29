@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:35:09.040600+00:00",
+  "generated_at": "2026-12-29T21:00:23.554186+00:00",
   "summary": {
     "total": 18,
     "passed": 18,
@@ -101,7 +101,7 @@
       "category": "Scoreboard",
       "rule": "Game IDs are unique",
       "passed": true,
-      "message": "All 4 game IDs are unique"
+      "message": "All 9 game IDs are unique"
     },
     {
       "category": "Scoreboard",
@@ -113,7 +113,7 @@
       "category": "Scoreboard",
       "rule": "Every game has exactly 2 teams",
       "passed": true,
-      "message": "All 4 games have exactly 2 teams"
+      "message": "All 9 games have exactly 2 teams"
     }
   ],
   "data": {
@@ -368,9 +368,9 @@
       },
       {
         "team": "Toronto Raptors",
-        "wins": 12,
+        "wins": 13,
         "losses": 19,
-        "win_pct": 0.38709676
+        "win_pct": 0.40625
       },
       {
         "team": "New York Knicks",
@@ -386,9 +386,9 @@
       },
       {
         "team": "Boston Celtics",
-        "wins": 23,
+        "wins": 24,
         "losses": 8,
-        "win_pct": 0.7419355
+        "win_pct": 0.75
       },
       {
         "team": "Milwaukee Bucks",
@@ -411,8 +411,8 @@
       {
         "team": "Cleveland Cavaliers",
         "wins": 15,
-        "losses": 17,
-        "win_pct": 0.46875
+        "losses": 18,
+        "win_pct": 0.45454547
       },
       {
         "team": "Detroit Pistons",
@@ -471,14 +471,14 @@
       {
         "team": "Denver Nuggets",
         "wins": 18,
-        "losses": 12,
-        "win_pct": 0.6
+        "losses": 13,
+        "win_pct": 0.58064514
       },
       {
         "team": "Minnesota Timberwolves",
-        "wins": 21,
+        "wins": 22,
         "losses": 12,
-        "win_pct": 0.6363636
+        "win_pct": 0.64705884
       },
       {
         "team": "Sacramento Kings",
@@ -493,13 +493,13 @@
         "win_pct": 0.19354838
       },
       {
-        "team": "Phoenix Suns",
-        "wins": 15,
-        "losses": 16,
-        "win_pct": 0.48387095
+        "team": "Golden State Warriors",
+        "wins": 16,
+        "losses": 17,
+        "win_pct": 0.4848485
       },
       {
-        "team": "Golden State Warriors",
+        "team": "Phoenix Suns",
         "wins": 16,
         "losses": 16,
         "win_pct": 0.5
@@ -513,8 +513,8 @@
       {
         "team": "New Orleans Pelicans",
         "wins": 8,
-        "losses": 25,
-        "win_pct": 0.24242425
+        "losses": 26,
+        "win_pct": 0.23529412
       },
       {
         "team": "Dallas Mavericks",
@@ -1306,9 +1306,9 @@
       },
       {
         "team": "Golden State Warriors",
-        "number": "23",
-        "player": "Draymond Green",
-        "player_id": "6589"
+        "number": "",
+        "player": "Anthony Davis",
+        "player_id": "6583"
       },
       {
         "team": "Golden State Warriors",
@@ -1342,12 +1342,6 @@
       },
       {
         "team": "Golden State Warriors",
-        "number": "4",
-        "player": "Moses Moody",
-        "player_id": "4432171"
-      },
-      {
-        "team": "Golden State Warriors",
         "number": "32",
         "player": "Georges Niang",
         "player_id": "2990969"
@@ -1363,12 +1357,6 @@
         "number": "2",
         "player": "Brandin Podziemski",
         "player_id": "4709138"
-      },
-      {
-        "team": "Golden State Warriors",
-        "number": "7",
-        "player": "Kristaps Porzingis",
-        "player_id": "3102531"
       },
       {
         "team": "Golden State Warriors",
@@ -3418,12 +3406,6 @@
       },
       {
         "team": "Washington Wizards",
-        "number": "23",
-        "player": "Anthony Davis",
-        "player_id": "6583"
-      },
-      {
-        "team": "Washington Wizards",
         "number": "4",
         "player": "AJ Dybantsa",
         "player_id": "5142718"
@@ -3439,6 +3421,12 @@
         "number": "16",
         "player": "Anthony Gill",
         "player_id": "2581184"
+      },
+      {
+        "team": "Washington Wizards",
+        "number": "",
+        "player": "Draymond Green",
+        "player_id": "6589"
       },
       {
         "team": "Washington Wizards",
@@ -3460,9 +3448,21 @@
       },
       {
         "team": "Washington Wizards",
+        "number": "",
+        "player": "Moses Moody",
+        "player_id": "4432171"
+      },
+      {
+        "team": "Washington Wizards",
         "number": "34",
         "player": "Felix Okpara",
         "player_id": "5105841"
+      },
+      {
+        "team": "Washington Wizards",
+        "number": "",
+        "player": "Kristaps Porzingis",
+        "player_id": "3102531"
       },
       {
         "team": "Washington Wizards",
@@ -3719,23 +3719,48 @@
     ],
     "games": [
       {
-        "game_id": "401910207",
-        "matchup": "TOR vs NO",
+        "game_id": "401910211",
+        "matchup": "ATL vs CHI",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910208",
-        "matchup": "BOS vs CLE",
+        "game_id": "401910212",
+        "matchup": "CHA vs ORL",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910209",
-        "matchup": "PHX vs GS",
+        "game_id": "401910213",
+        "matchup": "IND vs LAC",
         "score": "0 - 0"
       },
       {
-        "game_id": "401910210",
-        "matchup": "DEN vs MIN",
+        "game_id": "401910214",
+        "matchup": "DAL vs MIA",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910215",
+        "matchup": "MEM vs SA",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910216",
+        "matchup": "OKC vs MIL",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910217",
+        "matchup": "POR vs BKN",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910218",
+        "matchup": "SAC vs PHI",
+        "score": "0 - 0"
+      },
+      {
+        "game_id": "401910219",
+        "matchup": "LAL vs HOU",
         "score": "0 - 0"
       }
     ]
